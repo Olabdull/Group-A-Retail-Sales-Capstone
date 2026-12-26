@@ -1,4 +1,4 @@
-order_id,order_date,store_city,product,category,unit_price,quantity,discount_pct,payment_method,customer_type,revenue
+order_id,order_date,store_city,product,category,unit_price,quantity,discount_pct,payment_method,customer_type,net_revenue
 R1206,2026-07-21,Lagos,Indomie Carton,Noodles,6670.0,11,0.0,Card,Retail,73370.0
 R1023,2026-11-15,Abuja,Rice 5Kg,Grains,6810.0,11,15.0,Card,Retail,63673.5
 R1247,2026-08-17,Lagos,Milk Powder,Dairy,4320.0,8,10.0,Cash,Retail,31104.0
@@ -8,8 +8,10 @@ R1133,2026-07-09,Ibadan,Garri 5Kg,Tubers,2990.0,9,0.0,Transfer,Retail,26910.0
 R1037,2026-08-11,Ibadan,Garri 5Kg,Tubers,2660.0,10,15.0,Transfer,Retail,22610.0
 R1210,2026-08-20,Lagos,Beans 2Kg,Grains,3340.0,11,0.0,POS,Wholesale,36740.0
 R1283,2026-08-31,Abuja,Garri 5Kg,Tubers,2680.0,1,0.0,Cash,Retail,2680.0
+R1217,2026-10-03,Abuja,Vegetable Oil 3L,Cooking Oil,4420.0,11,5.0,POS,Wholesale,46189.0
 R1373,2026-10-19,Ibadan,Indomie Carton,Noodles,6200.0,3,5.0,Transfer,Wholesale,17670.0
 R1001,2026-07-27,Ibadan,Vegetable Oil 3L,Cooking Oil,8110.0,5,10.0,Cash,Wholesale,36495.0
+R1332,2026-09-20,Lagos,Rice 5Kg,Grains,4420.0,1,0.0,Transfer,Wholesale,4420.0
 R1297,2026-07-16,Abuja,Vegetable Oil 3L,Cooking Oil,7490.0,3,0.0,Card,Retail,22470.0
 R1242,2026-11-27,Port Harcourt,Vegetable Oil 3L,Cooking Oil,7980.0,7,0.0,Transfer,Retail,55860.0
 R1007,2026-08-25,Lagos,Yam Tuber,Tubers,1910.0,8,0.0,POS,Wholesale,15280.0
@@ -41,6 +43,7 @@ R1160,2026-11-24,Ibadan,Garri 5Kg,Tubers,2930.0,2,0.0,Cash,Retail,5860.0
 R1398,2026-11-27,Kano,Indomie Carton,Noodles,5970.0,11,0.0,Cash,Wholesale,65670.0
 R1162,2026-07-16,Port Harcourt,Indomie Carton,Noodles,5920.0,1,5.0,POS,Retail,5624.0
 R1376,2026-08-04,Abuja,Beans 2Kg,Grains,3370.0,7,5.0,POS,Retail,22410.5
+R1143,2026-09-01,Ibadan,Indomie Carton,Noodles,4420.0,1,0.0,POS,Retail,4420.0
 R1253,2026-10-08,Ibadan,Milk Powder,Dairy,4620.0,2,0.0,Card,Retail,9240.0
 R1005,2026-09-09,Port Harcourt,Vegetable Oil 3L,Cooking Oil,7850.0,11,10.0,Transfer,Wholesale,77715.0
 R1030,2026-10-05,Lagos,Vegetable Oil 3L,Cooking Oil,8370.0,8,10.0,Card,Retail,60264.0
@@ -215,6 +218,7 @@ R1285,2026-07-16,Kano,Tomato Paste,Condiments,930.0,5,0.0,Transfer,Wholesale,465
 R1200,2026-10-19,Lagos,Garri 5Kg,Tubers,2950.0,4,0.0,Transfer,Retail,11800.0
 R1255,2026-10-31,Lagos,Tomato Paste,Condiments,900.0,11,5.0,Transfer,Retail,9405.0
 R1174,2026-09-22,Kano,Rice 5Kg,Grains,6640.0,11,5.0,Transfer,Retail,69388.0
+R1299,2026-08-10,Lagos,Indomie Carton,Noodles,4420.0,4,0.0,POS,Retail,17680.0
 R1176,2026-09-08,Kano,Tomato Paste,Condiments,970.0,4,15.0,Transfer,Retail,3298.0
 R1379,2026-08-18,Ibadan,Vegetable Oil 3L,Cooking Oil,7710.0,7,10.0,Cash,Retail,48573.0
 R1145,2026-10-25,Abuja,Indomie Carton,Noodles,6060.0,2,0.0,Transfer,Wholesale,12120.0
@@ -313,6 +317,7 @@ R1019,2026-08-14,Lagos,Tomato Paste,Condiments,970.0,8,0.0,Transfer,Wholesale,77
 R1067,2026-09-30,Lagos,Vegetable Oil 3L,Cooking Oil,7560.0,9,0.0,Cash,Retail,68040.0
 R1188,2026-09-26,Ibadan,Garri 5Kg,Tubers,3000.0,5,0.0,Card,Retail,15000.0
 R1391,2026-09-13,Ibadan,Tomato Paste,Condiments,900.0,8,0.0,Cash,Retail,7200.0
+R1307,2026-08-05,Lagos,Beans 2Kg,Grains,4420.0,3,10.0,Transfer,Retail,11934.0
 R1252,2026-09-07,Lagos,Garri 5Kg,Tubers,2990.0,1,15.0,Transfer,Retail,2541.5
 R1334,2026-09-25,Port Harcourt,Yam Tuber,Tubers,1940.0,10,0.0,Card,Wholesale,19400.0
 R1043,2026-09-03,Abuja,Indomie Carton,Noodles,6050.0,10,0.0,Cash,Retail,60500.0
