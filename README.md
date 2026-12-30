@@ -22,10 +22,10 @@ Net Revenue = quantity × unit_price × (1 − discount_pct / 100)
 Python, pandas, Matplotlib, Seaborn, Google Colab
 
 ## Project Files
+- `README.md`
 - `capstone_retail_sales.csv` (raw data)
 - `cleaned_capstone_retail_sales.csv` (cleaned data)
 - `final_capstone_retail_sales.ipynb` (notebook)
-- `README.md`
 
 ## How to Run
 Open the notebook in Google Colab, upload `capstone_retail_sales.csv` in the Files panel, then choose Runtime > Restart session and run all.
